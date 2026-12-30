@@ -1,6 +1,6 @@
 ---
 name: ui-presets
-description: Design and build polished web pages, mobile app prototypes, dashboards, and UI components using a shared Apple-refined base plus scenario-specific presets (Consumer Liquid Glass, Coaching Editorial, Ops Workbench). Use whenever the user asks to design, generate, refine, or review web apps, mobile interfaces, prototypes, HTML/CSS/React layouts, or UI components.
+description: Design and build polished web pages, mobile app prototypes, dashboards, and UI components using a shared Apple-refined base plus scenario-specific presets (Consumer Liquid Glass, Coaching Editorial, Ops Workbench, Training Arena). Use whenever the user asks to design, generate, refine, or review web apps, mobile interfaces, prototypes, HTML/CSS/React layouts, or UI components.
 ---
 
 # Multi-Scenario UI Design System
@@ -20,8 +20,9 @@ Choose the primary preset based on the user's product context before writing cod
 1. **Consumer Liquid Glass** (`references/consumer-glass.md`): Personal apps, schedules, lifestyle tools, AI companions, and showcase pages. Uses `#F5F5F7` / `#0B0B0F` canvas and selective translucent glass on floating bars, docks, and modals.
 2. **Coaching Editorial** (`references/coaching-editorial.md`): Training camps, case studies, sparring/roleplay sandboxes, assessments, and structured learning reports. Uses cool slate-blue canvas, warm amber/gold merit badges, teal primary CTAs, and role-colored dialogue bubbles.
 3. **Ops Workbench** (`references/ops-workbench.md`): High-density consoles, triage queues, analytics tables, and multi-panel tools. Uses crisp 1px hairline borders, tight spacing, `tabular-nums`, and semantic status pills.
+4. **Training Arena** (`references/training-arena.md`): Mobile training arenas, roleplay sparring, scored practice modules, and learner course maps. The finalized house style for training products: light gray-blue canvas `#EEF1F6`, white rounded cards as containers with clean list rows as content, teal `#0891B2` full-width CTAs, four-color pastel icon tiles, and status pills (not-started gray, in-progress amber, done green).
 
-If the user does not specify a scenario, default to **Consumer Liquid Glass** for mobile/personal flows and **Coaching Editorial** for learning/review/evaluation flows, then note the active preset briefly.
+If the user does not specify a scenario, default to **Consumer Liquid Glass** for mobile/personal flows, **Training Arena** for learner-facing training/practice flows, and **Coaching Editorial** for case-study review/evaluation flows, then note the active preset briefly.
 
 ## Shared Baseline Rules
 
